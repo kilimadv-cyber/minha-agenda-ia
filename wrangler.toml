@@ -1,11 +1,8 @@
 name = "minha-agenda-ia"
+main = "worker.js"
 compatibility_date = "2026-12-25"
 
-[[d1_databases]]
-binding = "DB"
-database_name = "minha-agenda-db"
-# No deploy via Git no Cloudflare Pages, conecte o banco em:
-# Pages > Settings > Bindings > Add > D1 database (Variable name: DB, Database: minha-agenda-db).
-# Se preferir gerenciar os bindings via wrangler.toml, descomente abaixo com seu database_id real:
-# pages_build_output_dir = "."
-# database_id = "SEU_DATABASE_ID"
+[assets]
+directory = "."
+binding = "ASSETS"
+run_worker_first = ["/api/*"]

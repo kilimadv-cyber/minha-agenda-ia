@@ -6,3 +6,8 @@ compatibility_date = "2026-12-25"
 directory = "."
 binding = "ASSETS"
 run_worker_first = ["/api/*"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "minha_agenda"
+database_id = "e937fd2f-21a4-4702-8325-4005db00d882"
